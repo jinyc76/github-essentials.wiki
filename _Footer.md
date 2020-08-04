@@ -1,1 +1,1 @@
-[[home]]  /  [[history]]
+[[home]]  /  [[_history]]
