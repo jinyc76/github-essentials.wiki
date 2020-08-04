@@ -1,3 +1,5 @@
 I am a sidebar!
 
-* [[home]]
+* [[home#menu]]
+
+* [[home#Installation]]
