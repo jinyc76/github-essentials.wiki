@@ -1,6 +1,7 @@
 Welcome to the github-essentials wiki!
 
-#home_menu
+#menu
+-installation
 
 #Installation
 [[installation]]
