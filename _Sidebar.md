@@ -1,2 +1,3 @@
 I am a sidebar!
-[[home]]
+
+* [[home]]
